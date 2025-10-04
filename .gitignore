@@ -1,0 +1,20 @@
+# Variables de entorno con credenciales
+.env
+
+# Directorio de datos persistentes de CloudBeaver
+workspace/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
